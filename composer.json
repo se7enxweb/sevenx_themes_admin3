@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/sevenx_themes_admin3",
     "description": "eZ Publish extension which provides for a brand new default administration via admin3 design for any ezpublish compatible installations via a separate extension providing the design. Great for all eZ Publish based websites. Great for smart developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "ezpublish-compatible", "admin", "extension", "design" ],
     "homepage": "https://github.com/se7enxweb/sevenx_themes_admin3",
     "license": "GPL-2.0-or-later",
@@ -16,9 +16,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "sevenx_themes_admin3",
         "ezpublish-legacy-extension-name": "sevenx_themes_admin3"
     }
 }
