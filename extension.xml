@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="sevenx_themes_admin3">
+    <metadata>
+        <name>sevenx_themes_admin3</name>
+        <version>1.0.2</version>
+        <status>deprecated</status>
+        <replaced_by>kernel</replaced_by>
+        <copyright>Copyright (C) the original authors; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/sevenx_themes_admin3</info_url>
+    </metadata>
+</extension>

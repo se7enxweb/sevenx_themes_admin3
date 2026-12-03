@@ -19,6 +19,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "kernel" },
         "exponential-extension-name": "sevenx_themes_admin3",
         "ezpublish-legacy-extension-name": "sevenx_themes_admin3"
     }

@@ -61,3 +61,5 @@ WARRANTY OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
 
 The "GNU General Public License" (GPL) is available at
 [http://www.gnu.org/copyleft/gpl.html](http://www.gnu.org/copyleft/gpl.html).
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by kernel).
